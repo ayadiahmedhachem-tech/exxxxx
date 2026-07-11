@@ -1,0 +1,8 @@
+def multiply_list(numbers):
+    result = 1
+    for num in numbers:
+        result *= num
+    return result
+
+sample_list = [2, 3, 6]
+print("Result =", multiply_list(sample_list))
