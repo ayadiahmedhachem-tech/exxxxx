@@ -1,0 +1,18 @@
+# Creating a set
+my_set = {0, 1, 2, 3, 4}
+print(my_set)
+
+# Iterating over a set
+for item in my_set:
+    print(item)
+
+# Adding a member
+my_set.add(5)
+print(my_set)
+
+# Removing an item
+my_set.remove(0)   # raises KeyError if 0 isn't present
+print(my_set)
+
+# Safer removal option
+my_set.discard(100)  # does nothing if 100 isn't present, no error
